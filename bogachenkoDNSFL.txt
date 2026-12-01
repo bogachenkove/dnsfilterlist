@@ -180,6 +180,9 @@
 # [adlook.tech]
 ||adlook.tech^
 
+# [adlook.tv]
+||adlook.tv^
+
 # [admantx.com]
 ||admantx.com^
 
@@ -414,6 +417,9 @@
 # [bannerhost.ru]
 ||bannerhost.ru^
 
+# [beganiwishram.com]
+||beganiwishram.com^
+
 # [betweendigital.com]
 ||betweendigital.com^
 
@@ -451,6 +457,9 @@
 # [bonuscake.ru]
 ||bonuscake.ru^
 
+# [botman.ninja]
+||botman.ninja^
+
 # [bracdn.online]
 ||bracdn.online^
 
@@ -484,6 +493,9 @@
 # [bvtpk.com]
 ||bvtpk.com^
 
+# [bytegle.tech]
+||bytegle.tech^
+
 # [byteoversea.com]
 ||mon.byteoversea.com^
 
@@ -501,6 +513,9 @@
 
 # [cdn-fc.com]
 ||cdn-fc.com^
+
+# [cdnvideo.ru]
+||unisound.cdnvideo.ru^
 
 # [chartboost.com]
 ||chartboost.com^
@@ -639,6 +654,9 @@
 # [egotisticexcavateplywood.com]
 ||egotisticexcavateplywood.com^
 
+# [empact.digital]
+||empact.digital^
+
 # [endlesshandbaglinked.com]
 ||endlesshandbaglinked.com^
 
@@ -751,6 +769,9 @@
 # [go-mpulse.net]
 ||go-mpulse.net^
 
+# [goodcontentservice.top]
+||goodcontentservice.top^
+
 # [google.com]
 ||fundingchoicesmessages.google.com^
 ||googleadapis.l.google.com^
@@ -847,6 +868,9 @@
 # [hlx.page]
 ||rum.hlx.page^
 
+# [holaraphraus.com]
+||holaraphraus.com^
+
 # [hotjar.com]
 ||hotjar.com^
 
@@ -881,6 +905,9 @@
 # [indoleads.com]
 ||indoleads.com^
 
+# [indstat.me]
+||indstat.me^
+
 # [inmobi.com]
 ||inmobi.com^
 
@@ -902,14 +929,23 @@
 # [itv.com]
 ||cpt.itv.com^
 
+# [janitorprecisiontrio.com]
+||janitorprecisiontrio.com^
+
 # [juicyads.com]
 ||juicyads.com^
+
+# [jwpltx.com]
+||jwpltx.com^
 
 # [jyzkut.com]
 ||jyzkut.com^
 
 # [kargo.com]
 ||kargo.com^
+
+# [kayzen.io]
+||kayzen.io^
 
 # [kimberlite.io]
 ||kimberlite.io^
@@ -928,6 +964,9 @@
 
 # [liftoff.io^]
 ||liftoff.io^
+
+# [liftyad.xyz]
+||liftyad.xyz^
 
 # [live.com]
 ||g.live.com^
@@ -977,11 +1016,17 @@
 # [mb9pzp.ru]
 ||mb9pzp.ru^
 
+# [medfoodsafety.com]
+||medfoodsafety.com^
+
 # [media.net]
 ||media.net^
 
 # [mediation.goog]
 ||mediation.goog^
+
+# [metd12gim.com]
+||metd12gim.com^
 
 # [metriccca.ru]
 ||metriccca.ru^
@@ -1103,6 +1148,9 @@
 # [openfpcdn.io]
 ||openfpcdn.io^
 
+# [openrtbx.com]
+||openrtbx.com^
+
 # [openx.net]
 ||openx.net^
 
@@ -1142,6 +1190,9 @@
 
 # [permutive.com]
 ||permutive.com^
+
+# [personaly.bid]
+||personaly.bid^
 
 # [phgop1.com]
 ||phgop1.com^
@@ -1223,11 +1274,17 @@
 # [refersion.com]
 ||refersion.com^
 
+# [relap.io]
+||relap.io^
+
 # [retagro.com]
 ||retagro.com^
 
 # [rlcdn.com]
 ||rlcdn.com^
+
+# [rodexchange.com]
+||rodexchange.com^
 
 # [roistat.com]
 ||roistat.com^
@@ -1237,6 +1294,15 @@
 
 # [rstprgapipt.com]
 ||rstprgapipt.com^
+
+# [rtb-adbite.com]
+||rtb-adbite.com^
+
+# [rtbcdn.ru]
+||rtbcdn.ru^
+
+# [rtbwave.com]
+||rtbwave.com^
 
 # [rubiconproject.com]
 ||rubiconproject.com^
@@ -1253,6 +1319,9 @@
 ||goya.rutube.ru^
 ||ssp.rutube.ru^
 ||yast.rutube.ru^
+
+# [samplicio.us]
+||samplicio.us^
 
 # [samsungadhub.com]
 ||samsungadhub.com^
@@ -1316,6 +1385,9 @@
 # [skimresources.com]
 ||skimresources.com^
 
+# [smadex.com]
+||smadex.com^
+
 # [smartyads.com]
 ||smartyads.com^
 
@@ -1364,6 +1436,9 @@
 # [supersonicads.com]
 ||supersonicads.com^
 
+# [surfer.media]
+||surfer.media^
+
 # [survicate.com]
 ||survicate.com^
 
@@ -1396,6 +1471,9 @@
 
 # [targetads.io]
 ||targetads.io^
+
+# [tarqivo.com]
+||tarqivo.com^
 
 # [teads.tv]
 ||teads.tv^
@@ -1443,6 +1521,9 @@
 
 # [top100.ru]
 ||top100.ru^
+
+# [tpbid.com]
+||tpbid.com^
 
 # [trace-flow.ru]
 ||trace-flow.ru^
@@ -1533,6 +1614,9 @@
 # [viglink.com]
 ||viglink.com^
 
+# [vigo.tech]
+||vigo.tech^
+
 # [viously.com]
 ||viously.com^
 
@@ -1549,6 +1633,9 @@
 
 # [vk.ru]
 ||ms.vk.ru^
+
+# [vkvideo.ru]
+||ms.vkvideo.ru^
 
 # [vnmfvnkd.win]
 ||vnmfvnkd.win^
@@ -1628,9 +1715,18 @@
 # [x3mads.com]
 ||x3mads.com^
 
+# [xhamster.com]
+||collector.xhamster.com^
+
 # [xiaomi.com]
 ||mistat.xiaomi.com^
 ||mistat.*.xiaomi.com^
+
+# [xmoky.tech]
+||xmoky.tech^
+
+# [xxxbule.com]
+||x.xxxbule.com^
 
 # [yadro.ru]
 ||yadro.ru^
@@ -1785,8 +1881,14 @@
 # [zimoyzharko.org]
 ||zimoyzharko.org^
 
+# [zmaticoo.com]
+||zmaticoo.com^
+
 # [zog.link]
 ||zog.link^
+
+# [zrraksfxccuop.online]
+||zrraksfxccuop.online^
 
 # [zvuk.com]
 ||alloy-web.zvuk.com^
