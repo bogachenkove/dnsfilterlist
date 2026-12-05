@@ -998,11 +998,13 @@
 ||r0.mail.ru^
 ||r1.mail.ru^
 ||r3.mail.ru^
+||rv.mail.ru^
 ||rs.mail.ru^
 ||t.mail.ru^
 ||top-fwz1.mail.ru^
 ||trk.mail.ru^
 ||xray.mail.ru^
+||ad.mail.ru^
 
 # [mathtag.com]
 ||mathtag.com^
@@ -1666,6 +1668,7 @@
 
 # [wb.ru]
 ||a.wb.ru^
+||afb.wb.ru^
 ||acollector.wb.ru^
 
 # [weborama-tech.ru]
@@ -1892,3 +1895,21 @@
 
 # [zvuk.com]
 ||alloy-web.zvuk.com^
+
+# [gonet-ads.com]
+||gonet-ads.com^
+
+# [vuegenesisvue.com]
+||vuegenesisvue.com^
+
+# [google-analytics.com]
+||google-analytics.com^
+
+# [arcspire.io]
+||arcspire.io^
+
+# [admon.pro]
+||admon.pro^
+
+# [onetarget.ru]
+||onetarget.ru^
