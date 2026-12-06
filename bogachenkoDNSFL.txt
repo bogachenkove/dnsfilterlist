@@ -198,6 +198,9 @@
 # [admob.com]
 ||admob.com^
 
+# [admon.pro]
+||admon.pro^
+
 # [adnami.io]
 ||adnami.io^
 
@@ -230,6 +233,9 @@
 
 # [adrun.ru]
 ||adrun.ru^
+
+# [ads-twitter.com]
+||ads-twitter.com^
 
 # [adsafee.io]
 ||adsafee.io^
@@ -346,11 +352,17 @@
 # [amplitude.com]
 ||amplitude.com^
 
+# [anrdoezrs.net]
+||anrdoezrs.net^
+
 # [app-measurement-cn.com]
 ||app-measurement-cn.com^
 
 # [app-measurement.com]
 ||app-measurement.com^
+
+# [app.link]
+||app.link^
 
 # [appcenter.ms]
 ||appcenter.ms^
@@ -390,6 +402,9 @@
 # [aprtx.com]
 ||aprtx.com^
 
+# [arcspire.io]
+||arcspire.io^
+
 # [artfut.com]
 ||artfut.com^
 
@@ -401,6 +416,9 @@
 
 # [avito.ru]
 ||rt.avito.ru^
+
+# [awin1.com]
+||awin1.com^
 
 # [axjndvucr.com]
 ||axjndvucr.com^
@@ -451,6 +469,9 @@
 
 # [bluetrafficstream.com]
 ||bluetrafficstream.com^
+
+# [bnc.lt]
+||bnc.lt^
 
 # [bngwlt.com]
 ||bngwlt.com^
@@ -534,11 +555,17 @@
 # [clarity.ms]
 ||clarity.ms^
 
+# [clevertap-prod.com]
+||clevertap-prod.com^
+
 # [clickadu.com]
 ||clickadu.com^
 
 # [clicktale.net]
 ||clicktale.net^
+
+# [cloudflare.net]
+||connatix.com.cdn.cloudflare.net^
 
 # [cloudflareinsights.com]
 ||cloudflareinsights.com^
@@ -557,6 +584,9 @@
 
 # [confiant-integrations.net]
 ||confiant-integrations.net^
+
+# [connatix.com]
+||connatix.com^
 
 # [contextweb.com]
 ||contextweb.com^
@@ -639,6 +669,9 @@
 # [dspgate.ru]
 ||dspgate.ru^
 
+# [dynamicyield.com]
+||dynamicyield.com^
+
 # [dzen.ru]
 ||ms.dzen.ru^
 ||rum.dzen.ru^
@@ -692,6 +725,9 @@
 # [facebook.com]
 ||an.facebook.com^
 
+# [facebook.net]
+||connect.facebook.net^
+
 # [fastly-insights.com]
 ||fastly-insights.com^
 
@@ -738,6 +774,9 @@
 # [fullstory.com]
 ||fullstory.com^
 
+# [fwmrm.net]
+||fwmrm.net^
+
 # [fyber.com]
 ||fyber.com^
 
@@ -771,10 +810,17 @@
 # [go-mpulse.net]
 ||go-mpulse.net^
 
+# [gonet-ads.com]
+||gonet-ads.com^
+
 # [goodcontentservice.top]
 ||goodcontentservice.top^
 
+# [google-analytics.com]
+||google-analytics.com^
+
 # [google.com]
+||dai.google.com^
 ||fundingchoicesmessages.google.com^
 ||googleadapis.l.google.com^
 ||id.l.google.com^
@@ -792,7 +838,6 @@
 ||peoplestackwebexperiments-pa.*.google.com^
 ||s*-2mdn-net.l.google.com^
 ||waa-pa.*.google.com^
-||dai.google.com^
 
 # [googleadservices-cn.com]
 ||googleadservices-cn.com^
@@ -856,12 +901,9 @@
 # [heapanalytics.com]
 ||heapanalytics.com^
 
-# [icloud.com]
-||metrics.icloud.com^
-
 # [hicloud.com]
 ||logbak.hicloud.com^
-||logservice.hicloud.com^
+||logservice*.hicloud.com^
 ||metrics*.data.hicloud.com^
 
 # [highperformanceformat.com]
@@ -894,6 +936,9 @@
 # [hypelab.com]
 ||hypelab.com^
 
+# [icloud.com]
+||metrics.icloud.com^
+
 # [id5-sync.com]
 ||id5-sync.com^
 
@@ -910,6 +955,9 @@
 # [impactradius-event.com]
 ||impactradius-event.com^
 
+# [indexexchange.com]
+||indexexchange.com^
+
 # [indoleads.com]
 ||indoleads.com^
 
@@ -924,6 +972,9 @@
 
 # [inner-active.mobi]
 ||inner-active.mobi^
+
+# [innovid.com]
+||innovid.com^
 
 # [insightexpressai.com]
 ||insightexpressai.com^
@@ -945,6 +996,9 @@
 
 # [jwpltx.com]
 ||jwpltx.com^
+
+# [jwpsrv.com]
+||g.jwpsrv.com^
 
 # [jyzkut.com]
 ||jyzkut.com^
@@ -976,6 +1030,9 @@
 # [liftyad.xyz]
 ||liftyad.xyz^
 
+# [linksynergy.com]
+||linksynergy.com^
+
 # [live.com]
 ||g.live.com^
 
@@ -998,6 +1055,7 @@
 ||magsrv.com^
 
 # [mail.ru]
+||ad.mail.ru^
 ||an.mail.ru^
 ||b2.mail.ru^
 ||mediascope.mail.ru^
@@ -1006,13 +1064,15 @@
 ||r0.mail.ru^
 ||r1.mail.ru^
 ||r3.mail.ru^
-||rv.mail.ru^
 ||rs.mail.ru^
+||rv.mail.ru^
 ||t.mail.ru^
 ||top-fwz1.mail.ru^
 ||trk.mail.ru^
 ||xray.mail.ru^
-||ad.mail.ru^
+
+# [marketo.net]
+||marketo.net^
 
 # [mathtag.com]
 ||mathtag.com^
@@ -1060,8 +1120,13 @@
 ||mindbox.ru^
 
 # [miui.com]
+||tracking.*.miui.com^
+||tracking.miui.com^
 ||sec.miui.com^
 ||sec.*.miui.com^
+
+# [mixpanel.com]
+||mixpanel.com^
 
 # [mmstat.com]
 ||mmstat.com^
@@ -1143,11 +1208,20 @@
 # [omtrdc.net]
 ||omtrdc.net^
 
+# [onclickads.net]
+||onclickads.net^
+
 # [onelink.me]
 ||onelink.me^
 
+# [oneplus.net]
+||open.oneplus.net^
+
 # [onetag-sys.com]
 ||onetag-sys.com^
+
+# [onetarget.ru]
+||onetarget.ru^
 
 # [onvmu.com]
 ||onvmu.com^
@@ -1174,6 +1248,13 @@
 ||af.opera.com^
 ||op-mobile.opera.com^
 
+# [oppomobile.com]
+||ads.oppomobile.com^
+||adsfs.oppomobile.com^
+
+# [optimizely.com]
+||optimizely.com^
+
 # [otm-r.com]
 ||otm-r.com^
 
@@ -1182,6 +1263,12 @@
 
 # [outbrain.com]
 ||outbrain.com^
+
+# [snapchat.com]
+||ads.snapchat.com^
+
+# [ozon.ru]
+||sentry.ozon.ru^
 
 # [pangleglobal.com]
 ||pangleglobal.com^
@@ -1209,8 +1296,8 @@
 
 # [pinterest.com]
 ||ct.pinterest.com^
-||trk.pinterest.com^
 ||log.pinterest.com^
+||trk.pinterest.com^
 
 # [pippio.com]
 ||pippio.com^
@@ -1275,6 +1362,13 @@
 
 # [rayjump.com]
 ||rayjump.com^
+
+# [realme.com]
+||iot-logser.realme.com^
+||iot-*-logser.realme.com^
+
+# [realmemobile.com]
+||bdapi-ads.realmemobile.com^
 
 # [reddit.com]
 ||d.reddit.com^
@@ -1355,6 +1449,9 @@
 # [sbermarketing.ru]
 ||sbermarketing.ru^
 
+# [sc-static.net]
+||sc-static.net^
+
 # [scdn.co]
 ||adstudio-assets.scdn.co^
 
@@ -1402,6 +1499,15 @@
 
 # [smadex.com]
 ||smadex.com^
+
+# [smartclip.com]
+||smartclip.com^
+
+# [smartclip.net]
+||smartclip.net^
+
+# [smartclip.tv]
+||smartclip.tv^
 
 # [smartyads.com]
 ||smartyads.com^
@@ -1475,6 +1581,9 @@
 # [taobao.com]
 ||fourier.taobao.com^
 
+# [tapad.com]
+||tapad.com^
+
 # [tapioni.com]
 ||tapioni.com^
 
@@ -1511,6 +1620,13 @@
 # [tikhomira.link]
 ||tikhomira.link^
 
+# [tiktok.com]
+||ads-api.tiktok.com^
+||ads-sg.tiktok.com^
+||analytics-sg.tiktok.com^
+||analytics.tiktok.com^
+||business-api.tiktok.com^
+
 # [tiktokpangle-b.us]
 ||api*-access-ttp*.tiktokpangle-b.us^
 
@@ -1524,13 +1640,6 @@
 ||mon.tiktokv.com^
 ||mon*-*.tiktokv.com^
 ||tnc*-*.tiktokv.com^
-
-# [tiktok.com]
-||analytics-sg.tiktok.com^
-||business-api.tiktok.com^
-||analytics.tiktok.com^
-||ads-api.tiktok.com^
-||ads-sg.tiktok.com^
 
 # [tjk-njk.com]
 ||tjk-njk.com^
@@ -1549,6 +1658,9 @@
 
 # [trace-flow.ru]
 ||trace-flow.ru^
+
+# [trackcmp.net]
+||trackcmp.net^
 
 # [tradplusad.com]
 ||tradplusad.com^
@@ -1571,6 +1683,9 @@
 # [traffmovie.com]
 ||traffmovie.com^
 
+# [tremorhub.com]
+||tremorhub.com^
+
 # [tsyndicate.com]
 ||tsyndicate.com^
 
@@ -1582,6 +1697,9 @@
 
 # [twitch.tv]
 ||spade.twitch.tv^
+
+# [twitter.com]
+||ads-api.twitter.com^
 
 # [ufouxbwn.com]
 ||ufouxbwn.com^
@@ -1674,6 +1792,9 @@
 # [vtwenty.com]
 ||vtwenty.com^
 
+# [vuegenesisvue.com]
+||vuegenesisvue.com^
+
 # [vungle.com]
 ||vungle.com^
 
@@ -1688,8 +1809,8 @@
 
 # [wb.ru]
 ||a.wb.ru^
-||afb.wb.ru^
 ||acollector.wb.ru^
+||afb.wb.ru^
 ||marketplace-sentry.wb.ru^
 ||point-metrics.wb.ru^
 
@@ -1716,6 +1837,9 @@
 
 # [wheelroot.com]
 ||wheelroot.com^
+
+# [wikimedia.org]
+||intake-analytics.wikimedia.org^
 
 # [wildberries.ru]
 ||journal-bt.wildberries.ru^
@@ -1745,6 +1869,7 @@
 
 # [xiaomi.com]
 ||ad.xiaomi.com^
+||ad.intl.xiaomi.com^
 ||mistat.xiaomi.com^
 ||mistat.*.xiaomi.com^
 
@@ -1758,9 +1883,9 @@
 ||yadro.ru^
 
 # [yahoo.com]
+||ads.yahoo.com^
 ||udc.yahoo.com^
 ||udcm.yahoo.com^
-||ads.yahoo.com^
 
 # [yandex-net.ru]
 ||startup-mobile.ap.yandex-net.ru^
@@ -1905,6 +2030,9 @@
 # [zcvh.net]
 ||t*.zcvh.net^
 
+# [zenaps.com]
+||zenaps.com^
+
 # [zimoyzharko.org]
 ||zimoyzharko.org^
 
@@ -1919,125 +2047,3 @@
 
 # [zvuk.com]
 ||alloy-web.zvuk.com^
-
-# [gonet-ads.com]
-||gonet-ads.com^
-
-# [vuegenesisvue.com]
-||vuegenesisvue.com^
-
-# [google-analytics.com]
-||google-analytics.com^
-
-# [arcspire.io]
-||arcspire.io^
-
-# [admon.pro]
-||admon.pro^
-
-# [onetarget.ru]
-||onetarget.ru^
-
-# [onclickads.net]
-||onclickads.net^
-
-# [mixpanel.com]
-||mixpanel.com^
-
-# [clevertap-prod.com]
-||clevertap-prod.com^
-
-# [bnc.lt]
-||bnc.lt^
-
-# [app.link]
-||app.link^
-
-# [sc-static.net]
-||sc-static.net^
-
-# [oneplus.net]
-||open.oneplus.net^
-
-# [smartclip.com]
-||smartclip.com^
-
-# [smartclip.tv]
-||smartclip.tv^
-
-# [jwpsrv.com]
-||g.jwpsrv.com^
-
-# [connatix.com]
-||connatix.com^
-
-# [cloudflare.net]
-||connatix.com.cdn.cloudflare.net^
-
-# [linksynergy.com]
-||linksynergy.com^
-
-# [optimizely.com]
-||optimizely.com^
-
-# [marketo.net]
-||marketo.net^
-
-# [trackcmp.net]
-||trackcmp.net^
-
-# [indexexchange.com]
-||indexexchange.com^
-
-# [tapad.com]
-||tapad.com^
-
-# [awin1.com]
-||awin1.com^
-
-# [zenaps.com]
-||zenaps.com^
-
-# [dynamicyield.com]
-||dynamicyield.com^
-
-# [tremorhub.com]
-||tremorhub.com^
-
-# [innovid.com]
-||innovid.com^
-
-# [facebook.net]
-||connect.facebook.net^
-
-# [smartclip.net]
-||smartclip.net^
-
-# [fwmrm.net]
-||fwmrm.net^
-
-# [oppomobile.com]
-||ads.oppomobile.com^
-||adsfs.oppomobile.com^
-
-# [ozon.ru]
-||sentry.ozon.ru^
-
-# [wikimedia.org]
-||intake-analytics.wikimedia.org^
-
-# [realme.com]
-||iot-logser.realme.com^
-||iot-*-logser.realme.com^
-
-# [ads-twitter.com]
-||ads-twitter.com^
-
-# [twitter.com]
-||ads-api.twitter.com^
-
-# [anrdoezrs.net]
-||anrdoezrs.net^
-
-# [realmemobile.com]
-||bdapi-ads.realmemobile.com^
