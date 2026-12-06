@@ -335,6 +335,7 @@
 ||aax-eu.amazon.com^
 ||fls-na.amazon.com^
 ||unagi-na.amazon.com^
+||device-metrics-*.amazon.com^
 
 # [amazonaws.com]
 ||adtago.s3.amazonaws.com^
@@ -497,6 +498,7 @@
 ||bytegle.tech^
 
 # [byteoversea.com]
+||log.byteoversea.com^
 ||mon.byteoversea.com^
 
 # [calltouch.ru]
@@ -790,6 +792,7 @@
 ||peoplestackwebexperiments-pa.*.google.com^
 ||s*-2mdn-net.l.google.com^
 ||waa-pa.*.google.com^
+||dai.google.com^
 
 # [googleadservices-cn.com]
 ||googleadservices-cn.com^
@@ -853,8 +856,13 @@
 # [heapanalytics.com]
 ||heapanalytics.com^
 
+# [icloud.com]
+||metrics.icloud.com^
+
 # [hicloud.com]
 ||logbak.hicloud.com^
+||logservice.hicloud.com^
+||metrics*.data.hicloud.com^
 
 # [highperformanceformat.com]
 ||highperformanceformat.com^
@@ -1201,6 +1209,8 @@
 
 # [pinterest.com]
 ||ct.pinterest.com^
+||trk.pinterest.com^
+||log.pinterest.com^
 
 # [pippio.com]
 ||pippio.com^
@@ -1324,6 +1334,9 @@
 
 # [samplicio.us]
 ||samplicio.us^
+
+# [samsung.com]
+||smetrics.samsung.com^
 
 # [samsungadhub.com]
 ||samsungadhub.com^
@@ -1512,6 +1525,13 @@
 ||mon*-*.tiktokv.com^
 ||tnc*-*.tiktokv.com^
 
+# [tiktok.com]
+||analytics-sg.tiktok.com^
+||business-api.tiktok.com^
+||analytics.tiktok.com^
+||ads-api.tiktok.com^
+||ads-sg.tiktok.com^
+
 # [tjk-njk.com]
 ||tjk-njk.com^
 
@@ -1670,6 +1690,8 @@
 ||a.wb.ru^
 ||afb.wb.ru^
 ||acollector.wb.ru^
+||marketplace-sentry.wb.ru^
+||point-metrics.wb.ru^
 
 # [weborama-tech.ru]
 ||weborama-tech.ru^
@@ -1722,6 +1744,7 @@
 ||collector.xhamster.com^
 
 # [xiaomi.com]
+||ad.xiaomi.com^
 ||mistat.xiaomi.com^
 ||mistat.*.xiaomi.com^
 
@@ -1737,6 +1760,7 @@
 # [yahoo.com]
 ||udc.yahoo.com^
 ||udcm.yahoo.com^
+||ads.yahoo.com^
 
 # [yandex-net.ru]
 ||startup-mobile.ap.yandex-net.ru^
@@ -1913,3 +1937,107 @@
 
 # [onetarget.ru]
 ||onetarget.ru^
+
+# [onclickads.net]
+||onclickads.net^
+
+# [mixpanel.com]
+||mixpanel.com^
+
+# [clevertap-prod.com]
+||clevertap-prod.com^
+
+# [bnc.lt]
+||bnc.lt^
+
+# [app.link]
+||app.link^
+
+# [sc-static.net]
+||sc-static.net^
+
+# [oneplus.net]
+||open.oneplus.net^
+
+# [smartclip.com]
+||smartclip.com^
+
+# [smartclip.tv]
+||smartclip.tv^
+
+# [jwpsrv.com]
+||g.jwpsrv.com^
+
+# [connatix.com]
+||connatix.com^
+
+# [cloudflare.net]
+||connatix.com.cdn.cloudflare.net^
+
+# [linksynergy.com]
+||linksynergy.com^
+
+# [optimizely.com]
+||optimizely.com^
+
+# [marketo.net]
+||marketo.net^
+
+# [trackcmp.net]
+||trackcmp.net^
+
+# [indexexchange.com]
+||indexexchange.com^
+
+# [tapad.com]
+||tapad.com^
+
+# [awin1.com]
+||awin1.com^
+
+# [zenaps.com]
+||zenaps.com^
+
+# [dynamicyield.com]
+||dynamicyield.com^
+
+# [tremorhub.com]
+||tremorhub.com^
+
+# [innovid.com]
+||innovid.com^
+
+# [facebook.net]
+||connect.facebook.net^
+
+# [smartclip.net]
+||smartclip.net^
+
+# [fwmrm.net]
+||fwmrm.net^
+
+# [oppomobile.com]
+||ads.oppomobile.com^
+||adsfs.oppomobile.com^
+
+# [ozon.ru]
+||sentry.ozon.ru^
+
+# [wikimedia.org]
+||intake-analytics.wikimedia.org^
+
+# [realme.com]
+||iot-logser.realme.com^
+||iot-*-logser.realme.com^
+
+# [ads-twitter.com]
+||ads-twitter.com^
+
+# [twitter.com]
+||ads-api.twitter.com^
+
+# [anrdoezrs.net]
+||anrdoezrs.net^
+
+# [realmemobile.com]
+||bdapi-ads.realmemobile.com^
