@@ -315,6 +315,9 @@
 # [aisiteanalytics.com]
 ||aisiteanalytics.com^
 
+# [al-adtech.com]
+||al-adtech.com^
+
 # [alfasense.com]
 ||alfasense.com^
 
@@ -416,6 +419,8 @@
 
 # [avito.ru]
 ||rt.avito.ru^
+||sentry-mobile.avito.ru^
+||stats.avito.ru^
 
 # [awin1.com]
 ||awin1.com^
@@ -783,6 +788,9 @@
 # [gameanalytics.com]
 ||gameanalytics.com^
 
+# [geckad.com]
+||geckad.com^
+
 # [gemius.pl]
 ||gemius.pl^
 
@@ -851,6 +859,7 @@
 # [googleapis.com]
 ||androidtvchannels-pa.googleapis.com^
 ||androidtvwatsonfe-pa.googleapis.com^
+||appsgrowthpromo-pa.googleapis.com^
 ||crashlyticsreports-pa.googleapis.com^
 ||firebaselogging-pa.googleapis.com^
 ||firebaselogging.googleapis.com^
@@ -901,6 +910,9 @@
 # [heapanalytics.com]
 ||heapanalytics.com^
 
+# [hh.ru]
+||sentry.hh.ru^
+
 # [hicloud.com]
 ||logbak.hicloud.com^
 ||logservice*.hicloud.com^
@@ -908,6 +920,10 @@
 
 # [highperformanceformat.com]
 ||highperformanceformat.com^
+
+# [hihonorcloud.com]
+||metrics-*.hihonorcloud.com^
+||tracking-*.hihonorcloud.com^
 
 # [histats.com]
 ||histats.com^
@@ -920,6 +936,9 @@
 
 # [holaraphraus.com]
 ||holaraphraus.com^
+
+# [honor.com]
+||ads.honor.com^
 
 # [hotjar.com]
 ||hotjar.com^
@@ -954,6 +973,9 @@
 
 # [impactradius-event.com]
 ||impactradius-event.com^
+
+# [inappstory.ru]
+||inappstory.ru^
 
 # [indexexchange.com]
 ||indexexchange.com^
@@ -1033,6 +1055,9 @@
 # [linksynergy.com]
 ||linksynergy.com^
 
+# [live-video.net]
+||stats.live-video.net^
+
 # [live.com]
 ||g.live.com^
 
@@ -1056,9 +1081,11 @@
 
 # [mail.ru]
 ||ad.mail.ru^
+||alt-ad.mail.ru^
 ||an.mail.ru^
 ||b2.mail.ru^
 ||mediascope.mail.ru^
+||privacy-cs.mail.ru^
 ||pulse.mail.ru^
 ||r.mail.ru^
 ||r0.mail.ru^
@@ -1120,10 +1147,10 @@
 ||mindbox.ru^
 
 # [miui.com]
-||tracking.*.miui.com^
-||tracking.miui.com^
 ||sec.miui.com^
+||tracking.miui.com^
 ||sec.*.miui.com^
+||tracking.*.miui.com^
 
 # [mixpanel.com]
 ||mixpanel.com^
@@ -1139,6 +1166,9 @@
 
 # [moloco.com]
 ||moloco.com^
+
+# [monium.yandex]
+||ingest.monium.yandex^
 
 # [mopub.com]
 ||mopub.com^
@@ -1171,6 +1201,9 @@
 
 # [my.com]
 ||my.com^
+
+# [my.com]
+||tracker-api.my.com^
 
 # [myangular.life]
 ||myangular.life^
@@ -1263,9 +1296,6 @@
 
 # [outbrain.com]
 ||outbrain.com^
-
-# [snapchat.com]
-||ads.snapchat.com^
 
 # [ozon.ru]
 ||sentry.ozon.ru^
@@ -1416,6 +1446,11 @@
 # [rugfrfji.win]
 ||rugfrfji.win^
 
+# [rustore.ru]
+||ads-m.rustore.ru^
+||stats-dg.rustore.ru^
+||stats.rustore.ru^
+
 # [rutarget.ru]
 ||rutarget.ru^
 
@@ -1512,6 +1547,12 @@
 # [smartyads.com]
 ||smartyads.com^
 
+# [smi2.net]
+||smi2.net^
+
+# [snapchat.com]
+||ads.snapchat.com^
+
 # [snowplow.io]
 ||snowplow.io^
 
@@ -1563,6 +1604,9 @@
 # [survicate.com]
 ||survicate.com^
 
+# [swiftkey.com]
+||telemetry.api.swiftkey.com^
+
 # [taboola.com]
 ||taboola.com^
 
@@ -1598,6 +1642,9 @@
 
 # [tarqivo.com]
 ||tarqivo.com^
+
+# [tds.bid]
+||tds.bid^
 
 # [teads.tv]
 ||teads.tv^
@@ -1764,6 +1811,9 @@
 ||dc-int.services.visualstudio.com^
 ||dc.services.visualstudio.com^
 
+# [vk-analytics.ru]
+||vk-analytics.ru^
+
 # [vk-portal.net]
 ||vk-portal.net^
 
@@ -1813,6 +1863,7 @@
 ||afb.wb.ru^
 ||marketplace-sentry.wb.ru^
 ||point-metrics.wb.ru^
+||track.wb.ru^
 
 # [weborama-tech.ru]
 ||weborama-tech.ru^
@@ -1842,6 +1893,7 @@
 ||intake-analytics.wikimedia.org^
 
 # [wildberries.ru]
+||banners-bt.wildberries.ru^
 ||journal-bt.wildberries.ru^
 ||marketing-info.wildberries.ru^
 ||personal-clusters.wildberries.ru^
@@ -1868,8 +1920,8 @@
 ||collector.xhamster.com^
 
 # [xiaomi.com]
-||ad.xiaomi.com^
 ||ad.intl.xiaomi.com^
+||ad.xiaomi.com^
 ||mistat.xiaomi.com^
 ||mistat.*.xiaomi.com^
 
@@ -1975,6 +2027,7 @@
 ||abt.s3.yandex.net^
 ||appmetrica.yandex.net^
 ||browser-updater.yandex.net^
+||clck.yandex.net^
 ||csp.yandex.net^
 ||dr.yandex.net^
 ||dr2.yandex.net^
@@ -1995,6 +2048,7 @@
 ||bs-meta.yandex.ru^
 ||bs-metadsp.yandex.ru^
 ||bs.yandex.ru^
+||log.strm.yandex.ru^
 ||mads.yandex.ru^
 ||market-baobab.yandex.ru^
 ||mc.yandex.ru^
