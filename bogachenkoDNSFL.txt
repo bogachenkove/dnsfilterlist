@@ -174,6 +174,9 @@
 # [adjust.world]
 ||adjust.world^
 
+# [adlabs.ru]
+||adlabs.ru^
+
 # [adlightning.com]
 ||adlightning.com^
 
@@ -194,6 +197,12 @@
 
 # [admetrica.ru]
 ||admetrica.ru^
+
+# [admixer.com]
+||admixer.com^
+
+# [admixer.net]
+||admixer.net^
 
 # [admob.com]
 ||admob.com^
@@ -294,8 +303,14 @@
 # [advertronic.io]
 ||advertronic.io^
 
+# [advmaker.net]
+||advmaker.net^
+
 # [advmusic.com]
 ||advmusic.com^
+
+# [adwile.com]
+||adwile.com^
 
 # [adwolf.ru]
 ||adwolf.ru^
@@ -638,6 +653,9 @@
 # [digitaltarget.ru]
 ||digitaltarget.ru^
 
+# [directadvert.ru]
+||directadvert.ru^
+
 # [distribrey.com]
 ||distribrey.com^
 
@@ -803,6 +821,9 @@
 # [getads.ru]
 ||getads.ru^
 
+# [getintent.com]
+||getintent.com^
+
 # [getsentry.com]
 ||getsentry.com^
 
@@ -903,6 +924,12 @@
 
 # [gumgum.com]
 ||gumgum.com^
+
+# [gvt2.com]
+||beacons*.gvt2.com^
+
+# [gvt3.com]
+||beacons*.gvt3.com^
 
 # [hdacode.com]
 ||hdacode.com^
@@ -1025,6 +1052,9 @@
 # [jyzkut.com]
 ||jyzkut.com^
 
+# [kadam.net]
+||kadam.net^
+
 # [kargo.com]
 ||kargo.com^
 
@@ -1119,6 +1149,9 @@
 # [media.net]
 ||media.net^
 
+# [mediasniper.ru]
+||mediasniper.ru^
+
 # [mediation.goog]
 ||mediation.goog^
 
@@ -1157,6 +1190,9 @@
 
 # [mmstat.com]
 ||mmstat.com^
+
+# [mobileadx.ru]
+||mobileadx.ru^
 
 # [mobtop.com]
 ||mobtop.com^
@@ -1198,6 +1234,7 @@
 # [mts.ru]
 ||a.mts.ru^
 ||mtsopros.mts.ru^
+||rtb.mts.ru^
 
 # [my.com]
 ||my.com^
@@ -1437,6 +1474,9 @@
 # [rtbcdn.ru]
 ||rtbcdn.ru^
 
+# [rtbhouse.com]
+||rtbhouse.com^
+
 # [rtbwave.com]
 ||rtbwave.com^
 
@@ -1458,6 +1498,7 @@
 ||a.rutube.ru^
 ||ac.rutube.ru^
 ||goya.rutube.ru^
+||log.rutube.ru^
 ||ssp.rutube.ru^
 ||yast.rutube.ru^
 
@@ -1555,6 +1596,9 @@
 
 # [snowplow.io]
 ||snowplow.io^
+
+# [soloway.ru]
+||soloway.ru^
 
 # [sonicsads.com]
 ||sonicsads.com^
