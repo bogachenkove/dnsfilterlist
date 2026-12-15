@@ -57,6 +57,9 @@
 # [21wiz.com]
 ||21wiz.com^
 
+# [24smi.net]
+||24smi.net^
+
 # [2mdn.net]
 ||2mdn.net^
 
@@ -261,6 +264,9 @@
 # [adsensecustomsearchads.com]
 ||adsensecustomsearchads.com^
 
+# [adservings.ru]
+||adservings.ru^
+
 # [adskeeper.co.uk]
 ||adskeeper.co.uk^
 
@@ -436,6 +442,7 @@
 ||rt.avito.ru^
 ||sentry-mobile.avito.ru^
 ||stats.avito.ru^
+||trg.avito.ru^
 
 # [awin1.com]
 ||awin1.com^
@@ -458,6 +465,9 @@
 
 # [beganiwishram.com]
 ||beganiwishram.com^
+
+# [beloboka.link]
+||beloboka.link^
 
 # [betweendigital.com]
 ||betweendigital.com^
@@ -839,6 +849,9 @@
 # [go-mpulse.net]
 ||go-mpulse.net^
 
+# [goldapple.ru]
+||clickstream.goldapple.ru^
+
 # [gonet-ads.com]
 ||gonet-ads.com^
 
@@ -1215,6 +1228,9 @@
 # [moviead55.ru]
 ||moviead55.ru^
 
+# [mozilla.org]
+||ads.mozilla.org^
+
 # [mradx.net]
 ||mradx.net^
 
@@ -1525,6 +1541,10 @@
 # [sbermarketing.ru]
 ||sbermarketing.ru^
 
+# [sbrf.ru]
+||clickstream.sbrf.ru^
+||visor.sbrf.ru^
+
 # [sc-static.net]
 ||sc-static.net^
 
@@ -1699,6 +1719,12 @@
 # [telecomid.ru]
 ||telecomid.ru^
 
+# [teleport.media]
+||stat.teleport.media^
+
+# [terratraf.com]
+||terratraf.com^
+
 # [tettacrown.com]
 ||tettacrown.com^
 
@@ -1707,6 +1733,9 @@
 
 # [theguardian.com]
 ||ophan.theguardian.com^
+
+# [thunderbird.net]
+||incoming-telemetry.thunderbird.net^
 
 # [tikhomira.link]
 ||tikhomira.link^
@@ -1734,6 +1763,9 @@
 
 # [tjk-njk.com]
 ||tjk-njk.com^
+
+# [tns-counter.ru]
+||tns-counter.ru^
 
 # [tobsnssdk.com]
 ||toblog.tobsnssdk.com^
@@ -1817,6 +1849,9 @@
 
 # [usrpubtrk.com]
 ||usrpubtrk.com^
+
+# [ussp.io]
+||ussp.io^
 
 # [utraff.com]
 ||utraff.com^
@@ -1907,6 +1942,7 @@
 ||afb.wb.ru^
 ||marketplace-sentry.wb.ru^
 ||point-metrics.wb.ru^
+||status-tracker.wb.ru^
 ||track.wb.ru^
 
 # [weborama-tech.ru]
@@ -1971,6 +2007,9 @@
 
 # [xmoky.tech]
 ||xmoky.tech^
+
+# [xoalt.com]
+||xoalt.com^
 
 # [xxxbule.com]
 ||x.xxxbule.com^
