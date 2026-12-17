@@ -26,6 +26,8 @@
 /^(?:.*?[_.-])?rekl?(ama?)?\d*(?:[_.-]|$)/
 /^(?:.*?[_.-])?sponsor(?:s|ing)\d*(?:[_.-]|$)/
 /^(?:.*?[_.-])?teasers?\d*(?:[_.-]|$)/
+/^rtb[_.-]/
+/^ssp[_.-]/
 /^v(ast|paid)[_.-]/
 
 # [generic analytics domain rules]
@@ -705,6 +707,9 @@
 # [dynamicyield.com]
 ||dynamicyield.com^
 
+# [dynotech.io]
+||dynotech.io^
+
 # [dzen.ru]
 ||ms.dzen.ru^
 ||rum.dzen.ru^
@@ -962,6 +967,7 @@
 ||highperformanceformat.com^
 
 # [hihonorcloud.com]
+||ads-*.hihonorcloud.com^
 ||metrics-*.hihonorcloud.com^
 ||tracking-*.hihonorcloud.com^
 
@@ -1040,6 +1046,9 @@
 
 # [insightexpressai.com]
 ||insightexpressai.com^
+
+# [intent.ai]
+||intent.ai^
 
 # [ipvertnet.com]
 ||ipvertnet.com^
@@ -1204,6 +1213,9 @@
 # [mmstat.com]
 ||mmstat.com^
 
+# [mobileadexchange.net]
+||mobileadexchange.net^
+
 # [mobileadx.ru]
 ||mobileadx.ru^
 
@@ -1230,6 +1242,9 @@
 
 # [mozilla.org]
 ||ads.mozilla.org^
+
+# [mpsuadv.ru]
+||mpsuadv.ru^
 
 # [mradx.net]
 ||mradx.net^
@@ -1703,6 +1718,9 @@
 
 # [targetads.io]
 ||targetads.io^
+
+# [targetrtb.com]
+||targetrtb.com^
 
 # [tarqivo.com]
 ||tarqivo.com^
