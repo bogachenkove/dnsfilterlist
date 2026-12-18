@@ -251,6 +251,9 @@
 # [ads-twitter.com]
 ||ads-twitter.com^
 
+# [adsadvisor.io]
+||adsadvisor.io^
+
 # [adsafee.io]
 ||adsafee.io^
 
@@ -647,6 +650,9 @@
 # [customer.io]
 ||customer.io^
 
+# [cxhub.ru]
+||cxhub.ru^
+
 # [cxsqmfmb.com]
 ||cxsqmfmb.com^
 
@@ -1004,6 +1010,9 @@
 # [icloud.com]
 ||metrics.icloud.com^
 
+# [icmp0.ru]
+||icmp0.ru^
+
 # [id5-sync.com]
 ||id5-sync.com^
 
@@ -1143,12 +1152,16 @@
 ||r0.mail.ru^
 ||r1.mail.ru^
 ||r3.mail.ru^
+||reklama.mail.ru^
+||relap.mail.ru^
 ||rs.mail.ru^
 ||rv.mail.ru^
 ||t.mail.ru^
 ||top-fwz1.mail.ru^
+||top-staging.mail.ru^
 ||trk.mail.ru^
 ||xray.mail.ru^
+||1l-*.mail.ru^
 
 # [marketo.net]
 ||marketo.net^
@@ -1268,13 +1281,18 @@
 ||rtb.mts.ru^
 
 # [my.com]
-||my.com^
-
-# [my.com]
+||target.my.com
 ||tracker-api.my.com^
+||tracker.my.com^
+
+# [myadx.net]
+||myadx.net^
 
 # [myangular.life]
 ||myangular.life^
+
+# [mytrk.link]
+||mytrk.link^
 
 # [nelreports.net]
 ||nelreports.net^
@@ -1518,7 +1536,11 @@
 ||rugfrfji.win^
 
 # [rustore.ru]
+||ads-integration.rustore.ru^
 ||ads-m.rustore.ru^
+||adv.rustore.ru^
+||click.rustore.ru^
+||pixel.rustore.ru^
 ||stats-dg.rustore.ru^
 ||stats.rustore.ru^
 
@@ -1581,6 +1603,9 @@
 # [sentry.io]
 ||sentry.io^
 
+# [servedbyivo.com]
+||servedbyivo.com^
+
 # [servetraff.com]
 ||servetraff.com^
 
@@ -1589,6 +1614,12 @@
 
 # [serving-sys.ru]
 ||serving-sys.ru^
+
+# [shareaholic.com]
+||shareaholic.com^
+
+# [shareaholic.net]
+||shareaholic.net^
 
 # [sharethrough.com]
 ||sharethrough.com^
@@ -1915,11 +1946,17 @@
 ||vk-portal.net^
 
 # [vk.com]
+||adv.vk.com^
+||analytics.vk.com^
 ||ms.vk.com^
 ||ms.*.vk.com^
 
 # [vk.ru]
 ||ms.vk.ru^
+||target.vk.ru^
+
+# [vkplay.ru]
+||1l-*.vkplay.ru^
 
 # [vkvideo.ru]
 ||ms.vkvideo.ru^
@@ -1991,6 +2028,7 @@
 ||intake-analytics.wikimedia.org^
 
 # [wildberries.ru]
+||ads-media.wildberries.ru^
 ||banners-bt.wildberries.ru^
 ||journal-bt.wildberries.ru^
 ||marketing-info.wildberries.ru^
@@ -2138,6 +2176,7 @@
 ||offerwall.yandex.net^
 ||startup.mobile.yandex.net^
 ||static-mon.yandex.net^
+||tracking.ott.yandex.net^
 
 # [yandex.ru]
 ||adfox.yandex.ru^
@@ -2153,6 +2192,7 @@
 ||mads.yandex.ru^
 ||market-baobab.yandex.ru^
 ||mc.yandex.ru^
+||media-adv.market.yandex.ru^
 ||statchecker.yandex.ru^
 ||surveys.yandex.ru^
 ||uaas.yandex.ru^
