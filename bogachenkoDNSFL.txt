@@ -354,6 +354,9 @@
 # [alibaba.com]
 ||tdum.alibaba.com^
 
+# [aliexpress.ru]
+||aemetrics.aliexpress.ru^
+
 # [aliyun.com]
 ||acjs.aliyun.com^
 
@@ -1129,6 +1132,9 @@
 # [llvpn.com]
 ||llvpn.com^
 
+# [lordhq.biz]
+||lordhq.biz^
+
 # [luckyorange.com]
 ||luckyorange.com^
 
@@ -1396,6 +1402,9 @@
 
 # [ozon.ru]
 ||sentry.ozon.ru^
+
+# [pangle-b.io]
+||pangle-b.io^
 
 # [pangleglobal.com]
 ||pangleglobal.com^
@@ -1814,6 +1823,7 @@
 ||ads-sg.tiktok.com^
 ||analytics-sg.tiktok.com^
 ||analytics.tiktok.com^
+||analytics.us.tiktok.com^
 ||business-api.tiktok.com^
 
 # [tiktokpangle-b.us]
@@ -2071,6 +2081,9 @@
 
 # [x3mads.com]
 ||x3mads.com^
+
+# [x5.ru]
+||observability.x5.ru^
 
 # [xhamster.com]
 ||collector.xhamster.com^
