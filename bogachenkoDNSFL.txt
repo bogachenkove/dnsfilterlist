@@ -312,6 +312,9 @@
 # [adtrafficquality.google]
 ||adtrafficquality.google^
 
+# [adverdata.net]
+||adverdata.net^
+
 # [advertronic.io]
 ||advertronic.io^
 
@@ -1243,6 +1246,9 @@
 # [moe.video]
 ||moe.video^
 
+# [moengage.com]
+||moengage.com^
+
 # [moloco.com]
 ||moloco.com^
 
@@ -1566,6 +1572,7 @@
 # [samsung.com]
 ||dc.dqa.samsung.com^
 ||nmetrics.samsung.com^
+||regi.di.atlas.samsung.com^
 ||smetrics.samsung.com^
 
 # [samsungadhub.com]
@@ -1573,6 +1580,12 @@
 
 # [samsungads.com]
 ||samsungads.com^
+
+# [samsungapps.com]
+||ureca.samsungapps.com^
+
+# [samsungrs.com]
+||sspapi-prd.samsungrs.com^
 
 # [sape.ru]
 ||sape.ru^
