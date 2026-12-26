@@ -5,6 +5,7 @@
 ! License: https://raw.githubusercontent.com/bogachenkove/dnsfilterlist/master/LICENSE
 
 # [generic ads domain rules]
+/^(?:.*?[_.-])?(?:ban?ners?|bnrs?)\d*(?:[_.-]|$)/
 /^(?:.*?[_.-])?ad(?:[svx]|fs|vert(?:is(?:ing|ement)?|ing)?)?\d*(?:[_.-]|$)/
 /^(?:.*?[_.-])?adcli?ck\d*(?:[_.-]|$)/
 /^(?:.*?[_.-])?adlink\d*(?:[_.-]|$)/
@@ -17,7 +18,6 @@
 /^(?:.*?[_.-])?adtrack\d*(?:[_.-]|$)/
 /^(?:.*?[_.-])?adtraff?ic\d*(?:[_.-]|$)/
 /^(?:.*?[_.-])?adview\d*(?:[_.-]|$)/
-/^(?:.*?[_.-])?bann?ers?\d*(?:[_.-]|$)/
 /^(?:.*?[_.-])?commercial\d*(?:[_.-]|$)/
 /^(?:.*?[_.-])?monetiz(?:e|ation|ing|a[ts]ia)?\d*(?:[_.-]|$)/
 /^(?:.*?[_.-])?preroll\d*(?:[_.-]|$)/
@@ -104,6 +104,9 @@
 
 # [activemetering.com]
 ||activemetering.com^
+
+# [ad-delivery.net]
+||ad-delivery.net^
 
 # [adcamp.ru]
 ||adcamp.ru^
@@ -1272,6 +1275,8 @@
 
 # [mozilla.org]
 ||ads.mozilla.org^
+||crash-stats.mozilla.org^
+||telemetry.mozilla.org^
 
 # [mpsuadv.ru]
 ||mpsuadv.ru^
@@ -1340,6 +1345,10 @@
 
 # [ok.ru]
 ||ms.ok.ru^
+
+# [okko.tv]
+||stat.okko.tv^
+||stat2.okko.tv^
 
 # [omtrdc.net]
 ||omtrdc.net^
@@ -1493,6 +1502,7 @@
 ||queachycorer.com^
 
 # [rambler.ru]
+||kraken-cls.rambler.ru^
 ||rcmjs.rambler.ru^
 ||ssp.rambler.ru^
 
@@ -1602,6 +1612,7 @@
 # [sberbank.ru]
 ||bfds.sberbank.ru^
 ||clickstream.sberbank.ru^
+||stat.online.sberbank.ru^
 ||visor.sberbank.ru^
 
 # [sbermarketing.ru]
