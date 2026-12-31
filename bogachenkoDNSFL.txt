@@ -583,6 +583,7 @@
 ||cdn-fc.com^
 
 # [cdnvideo.ru]
+||umstat.cdnvideo.ru^
 ||unisound.cdnvideo.ru^
 
 # [chartboost.com]
@@ -1550,9 +1551,6 @@
 # [rtb-adbite.com]
 ||rtb-adbite.com^
 
-# [rtbcdn.ru]
-||rtbcdn.ru^
-
 # [rtbhouse.com]
 ||rtbhouse.com^
 
@@ -2221,6 +2219,7 @@
 ||startup.mobile.yandex.net^
 ||static-mon.yandex.net^
 ||tracking.ott.yandex.net^
+||telemetry.music.yandex.net^
 
 # [yandex.ru]
 ||adfox.yandex.ru^
@@ -2286,3 +2285,10 @@
 
 # [zvuk.com]
 ||alloy-web.zvuk.com^
+
+# [samsungdm.com]
+||diagmon-serviceapi.samsungdm.com^
+
+# [360.cn]
+||agt.p.360.cn^
+||tr.p.360.cn^
